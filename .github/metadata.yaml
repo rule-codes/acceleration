@@ -1,0 +1,9 @@
+description: "Acceleration for Swift: how fast a velocity changes, in metres per second squared, as a kind of quantity."
+topics:
+  - primitives
+  - quantity
+  - physics
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
