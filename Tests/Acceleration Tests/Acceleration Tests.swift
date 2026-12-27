@@ -15,8 +15,8 @@ extension `Acceleration Tests` {
     }
 
     @Suite struct `An acceleration is a velocity over a time` {
-        @Test func `Its dimension balances`() {
-            #expect(Acceleration.dimension == Velocity.dimension / Time.Duration.dimension)
+        @Test func `Its dimension balances`() throws {
+            #expect(try Acceleration.dimension == Velocity.dimension / Time.Duration.dimension)
         }
 
         @Test func `A velocity over a time, and back`() {
